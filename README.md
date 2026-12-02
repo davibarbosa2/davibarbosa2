@@ -1,11 +1,10 @@
 # Davi Barbosa
 
-Engenheiro de software full-stack em Niterói, RJ. Atualmente na [Zoox Smart](https://github.com/zooxsmart-eye), construindo uma plataforma de dados com agentes de IA: front-end e BFF em Nuxt, microsserviços em Python/FastAPI e infraestrutura serverless na AWS.
-
-**Stack:** Vue, Nuxt, TypeScript, Python, FastAPI, PostgreSQL, AWS (Lambda, SQS), MCP, LLMs
+Engenheiro de software no Rio de Janeiro. Arquitetura de sistemas, produtos web, plataformas de dados com IA na [Zoox Smart](https://github.com/zooxsmart-eye) e ferramentas para fluxos com agentes.
 
 ## Projetos
 
+- [offload](https://github.com/davibarbosa2/offload): roda builds, typechecks e suítes de testes numa VM remota descartável (começando pelo Google Colab) como se rodassem local.
 - [blackbox](https://github.com/davibarbosa2/blackbox): investigação de incidentes com agentes de IA comprometidos, com remediação de menor privilégio aprovada por humano e verificada pela repetição do ataque.
 
 ## Contato
